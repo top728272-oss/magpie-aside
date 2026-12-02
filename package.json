@@ -1,6 +1,6 @@
 {
   "name": "magpie-aside",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "magpie provider plugin: Aside subscription models through the Aside AI gateway",
   "type": "module",
   "main": "./index.mjs",
@@ -18,7 +18,8 @@
     "opencode",
     "opencode-plugin",
     "magpie",
-    "aside"
+    "aside",
+    "magpie-plugin"
   ],
   "license": "MIT",
   "author": "top728272-oss",
